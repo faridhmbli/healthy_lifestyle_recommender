@@ -1,0 +1,19 @@
+{
+  "profile_id": null,
+  "session_id": "a377b9b8-f75f-4c2f-b121-9ab3732e5181",
+  "age": 23,
+  "gender": "female",
+  "height": 159,
+  "weight": 45,
+  "activity_level": "light",
+  "health_goals": "fitness",
+  "dietary_preferences": "omnivore",
+  "health_conditions": [
+    "asma"
+  ],
+  "allergies": [
+    "susu"
+  ],
+  "created_at": "2025-06-06T01:14:35.304011",
+  "updated_at": "2025-06-06T01:14:35.305584"
+}

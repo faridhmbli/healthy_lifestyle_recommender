@@ -1,0 +1,15 @@
+{
+  "profile_id": null,
+  "session_id": "d3324e09-2922-40ce-9724-341ec805be9e",
+  "age": 25,
+  "gender": "female",
+  "height": 160,
+  "weight": 40,
+  "activity_level": "light",
+  "health_goals": "general_health",
+  "dietary_preferences": "pescatarian",
+  "health_conditions": "",
+  "allergies": "",
+  "created_at": "2025-06-08T03:57:36.110695",
+  "updated_at": "2025-06-08T03:57:36.112108"
+}

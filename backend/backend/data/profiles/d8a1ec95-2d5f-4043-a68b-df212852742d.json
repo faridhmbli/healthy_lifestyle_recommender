@@ -1,0 +1,15 @@
+{
+  "profile_id": null,
+  "session_id": "d8a1ec95-2d5f-4043-a68b-df212852742d",
+  "age": 21,
+  "gender": "male",
+  "height": 170,
+  "weight": 80,
+  "activity_level": "moderate",
+  "health_goals": "weight_loss",
+  "dietary_preferences": "omnivore",
+  "health_conditions": "",
+  "allergies": "",
+  "created_at": "2026-01-09T14:28:24.194890",
+  "updated_at": "2026-01-09T14:28:24.195871"
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "sleep_rec_id": 1,
+    "title": "Maintain a Consistent Sleep Schedule",
+    "description": "Go to bed and wake up at the same time every day, even on weekends, to regulate your body's internal clock.",
+    "category": "sleep_schedule",
+    "tags": "consistency,routine,circadian_rhythm"
+  },
+  {
+    "sleep_rec_id": 2,
+    "title": "Create a Relaxing Bedtime Routine",
+    "description": "Develop a pre-sleep routine that helps you wind down, such as reading, taking a warm bath, or practicing relaxation techniques.",
+    "category": "falling_asleep",
+    "tags": "relaxation,routine,stress_reduction"
+  },
+  {
+    "sleep_rec_id": 3,
+    "title": "Optimize Your Sleep Environment",
+    "description": "Keep your bedroom cool, dark, and quiet. Consider using earplugs, eye shades, or white noise machines if needed.",
+    "category": "sleep_environment",
+    "tags": "bedroom,comfort,distraction_free"
+  },
+  {
+    "sleep_rec_id": 4,
+    "title": "Limit Screen Time Before Bed",
+    "description": "Avoid screens (phones, tablets, computers) at least 1 hour before bedtime, as blue light can interfere with melatonin production.",
+    "category": "falling_asleep",
+    "tags": "blue_light,electronics,melatonin"
+  },
+  {
+    "sleep_rec_id": 5,
+    "title": "Watch Your Diet",
+    "description": "Avoid large meals, caffeine, and alcohol close to bedtime, as they can disrupt sleep quality.",
+    "category": "sleep_quality",
+    "tags": "diet,caffeine,alcohol"
+  },
+  {
+    "sleep_rec_id": 6,
+    "title": "Regular Physical Activity",
+    "description": "Regular exercise can help you fall asleep faster and enjoy deeper sleep, but avoid vigorous activity close to bedtime.",
+    "category": "sleep_quality",
+    "tags": "exercise,timing,energy"
+  },
+  {
+    "sleep_rec_id": 7,
+    "title": "Manage Stress and Anxiety",
+    "description": "Practice stress-reduction techniques such as meditation, deep breathing, or journaling to calm your mind before sleep.",
+    "category": "falling_asleep",
+    "tags": "stress,anxiety,relaxation_techniques"
+  },
+  {
+    "sleep_rec_id": 8,
+    "title": "Limit Daytime Naps",
+    "description": "If you nap during the day, keep it short (20-30 minutes) and before 3 PM to avoid interfering with nighttime sleep.",
+    "category": "sleep_schedule",
+    "tags": "napping,daytime,duration"
+  },
+  {
+    "sleep_rec_id": 9,
+    "title": "Evaluate Your Mattress and Pillows",
+    "description": "Ensure your mattress and pillows provide proper support and comfort. Replace them if they're old or uncomfortable.",
+    "category": "sleep_environment",
+    "tags": "comfort,support,equipment"
+  },
+  {
+    "sleep_rec_id": 10,
+    "title": "Seek Morning Sunlight",
+    "description": "Exposure to natural light in the morning helps regulate your circadian rhythm and improve sleep quality at night.",
+    "category": "sleep_schedule",
+    "tags": "sunlight,circadian_rhythm,morning_routine"
+  }
+]

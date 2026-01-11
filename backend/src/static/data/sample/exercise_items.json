@@ -1,0 +1,122 @@
+[
+  {
+    "exercise_id": 1,
+    "name": "Walking",
+    "description": "Low-impact cardio exercise suitable for all fitness levels.",
+    "category": "cardio",
+    "intensity": "low",
+    "calories_burned": 100,
+    "duration_minutes": 30,
+    "equipment_needed": "none",
+    "tags": "beginner,outdoor,low_impact",
+    "image_url": "walking.jpg"
+  },
+  {
+    "exercise_id": 2,
+    "name": "Jogging",
+    "description": "Moderate-impact cardio exercise for improved cardiovascular health.",
+    "category": "cardio",
+    "intensity": "medium",
+    "calories_burned": 280,
+    "duration_minutes": 30,
+    "equipment_needed": "running_shoes",
+    "tags": "intermediate,outdoor,moderate_impact",
+    "image_url": "jogging.jpg"
+  },
+  {
+    "exercise_id": 3,
+    "name": "Bodyweight Squats",
+    "description": "Lower body strength exercise using your own bodyweight.",
+    "category": "strength",
+    "intensity": "medium",
+    "calories_burned": 100,
+    "duration_minutes": 15,
+    "equipment_needed": "none",
+    "tags": "beginner,lower_body,no_equipment",
+    "image_url": "squats.jpg"
+  },
+  {
+    "exercise_id": 4,
+    "name": "Push-ups",
+    "description": "Upper body strength exercise targeting chest, shoulders, and triceps.",
+    "category": "strength",
+    "intensity": "medium",
+    "calories_burned": 100,
+    "duration_minutes": 15,
+    "equipment_needed": "none",
+    "tags": "intermediate,upper_body,no_equipment",
+    "image_url": "pushups.jpg"
+  },
+  {
+    "exercise_id": 5,
+    "name": "Yoga",
+    "description": "Mind-body practice combining physical postures, breathing techniques, and meditation.",
+    "category": "flexibility",
+    "intensity": "low",
+    "calories_burned": 150,
+    "duration_minutes": 30,
+    "equipment_needed": "yoga_mat",
+    "tags": "beginner,mind_body,stress_reduction",
+    "image_url": "yoga.jpg"
+  },
+  {
+    "exercise_id": 6,
+    "name": "HIIT Workout",
+    "description": "High-intensity interval training alternating between intense exercise and rest periods.",
+    "category": "cardio",
+    "intensity": "high",
+    "calories_burned": 400,
+    "duration_minutes": 20,
+    "equipment_needed": "none",
+    "tags": "advanced,time_efficient,fat_burning",
+    "image_url": "hiit.jpg"
+  },
+  {
+    "exercise_id": 7,
+    "name": "Swimming",
+    "description": "Full-body, low-impact exercise in water.",
+    "category": "cardio",
+    "intensity": "medium",
+    "calories_burned": 300,
+    "duration_minutes": 30,
+    "equipment_needed": "swimwear",
+    "tags": "intermediate,full_body,low_impact",
+    "image_url": "swimming.jpg"
+  },
+  {
+    "exercise_id": 8,
+    "name": "Cycling",
+    "description": "Lower body cardio exercise with low joint impact.",
+    "category": "cardio",
+    "intensity": "medium",
+    "calories_burned": 300,
+    "duration_minutes": 30,
+    "equipment_needed": "bicycle",
+    "tags": "intermediate,lower_body,low_impact",
+    "image_url": "cycling.jpg"
+  },
+  {
+    "exercise_id": 9,
+    "name": "Plank",
+    "description": "Core strengthening isometric exercise.",
+    "category": "strength",
+    "intensity": "medium",
+    "calories_burned": 50,
+    "duration_minutes": 5,
+    "equipment_needed": "none",
+    "tags": "beginner,core,no_equipment",
+    "image_url": "plank.jpg"
+  },
+  {
+    "exercise_id": 10,
+    "name": "Pilates",
+    "description": "Exercise system focused on core strength, flexibility, and body awareness.",
+    "category": "flexibility",
+    "intensity": "medium",
+    "calories_burned": 175,
+    "duration_minutes": 30,
+    "equipment_needed": "mat",
+    "tags": "intermediate,core,mind_body",
+    "image_url": "pilates.jpg"
+  }
+]

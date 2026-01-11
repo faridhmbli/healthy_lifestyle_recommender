@@ -1,0 +1,15 @@
+{
+  "profile_id": null,
+  "session_id": "e4627e60-f962-4aa3-af91-0b6b82981044",
+  "age": 20,
+  "gender": "male",
+  "height": 170,
+  "weight": 60,
+  "activity_level": "light",
+  "health_goals": "muscle_gain",
+  "dietary_preferences": "low_carb",
+  "health_conditions": "",
+  "allergies": "",
+  "created_at": "2025-06-06T00:57:58.284178",
+  "updated_at": "2025-06-06T00:57:58.286486"
+}

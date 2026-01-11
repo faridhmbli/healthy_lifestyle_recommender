@@ -1,0 +1,19 @@
+{
+  "profile_id": null,
+  "session_id": "47d46793-3316-4bc0-9432-15d760275fc6",
+  "age": 28,
+  "gender": "male",
+  "height": 175,
+  "weight": 88,
+  "activity_level": "light",
+  "health_goals": "weight_loss",
+  "dietary_preferences": "vegetarian",
+  "health_conditions": [
+    "asma"
+  ],
+  "allergies": [
+    "kacang"
+  ],
+  "created_at": "2025-06-08T03:59:37.809277",
+  "updated_at": "2025-06-08T03:59:37.810816"
+}
